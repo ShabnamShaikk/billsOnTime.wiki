@@ -1,0 +1,1 @@
+I am Gahana Swetha Sanagala, In GDP 1 I had worked on vs code with java script. In GDP 2 I am going to work on new stack so I will work my best and gain some practical experience with in given time.
