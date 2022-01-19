@@ -1,9 +1,9 @@
 
-Section Name: GDP2- Section 01
+### Section Name: GDP2- Section 01
 
-Group Name: Group08.
+### Group Name: Group08.
 
-Group Members:
+### Group Members & their wiki links:
 
 Shabnam Shaik - https://github.com/S542362/BillsOnTime/wiki/Shabnam-Shaik
 
