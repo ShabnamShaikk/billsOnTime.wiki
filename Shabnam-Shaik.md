@@ -1,5 +1,8 @@
 # Shabnam Shaik
 ## My Work Log
+### Sunday, January 23rd 2022
+I  worked along with my teammate and decided on clients. According to the client requirements, I designed UI page for homepage & homepage after logging in. Also designed ER diagram. I also worked along with my teammate on creating RFP document in which UI sketches, Er diagram, Project Description and Working is been updated. More information about the project will be updated in RPF in coming week.
+
 ### Thursday, January 20th 2022
 I worked on my Milestone 02, by learning the real time work log data entries in the personal wiki page of group repo. 
 
