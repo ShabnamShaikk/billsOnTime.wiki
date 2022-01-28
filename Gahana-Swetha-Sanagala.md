@@ -1,6 +1,6 @@
 # Gahana Swetha Sanagala
 ## Thursday, January 27, 2022
-I worked on statement of purpose which tell the purpose of our project and project vision that can help to elaborate the exact project.
+I worked in RFP, statement of purpose which tell the purpose of our project and project vision that can help to elaborate the exact project.
 ## Sunday, January 23, 2022
 I worked on RFP where I created the UI sketches for Login page, Sign Up page, View Bill page and Add Bill page, according to the clients requirements. I also updated project description and working. In coming weeks, I am going to work on remining RFP document.
 
