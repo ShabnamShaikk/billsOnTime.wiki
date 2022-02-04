@@ -1,4 +1,6 @@
 # Gahana Swetha Sanagala
+## Thursday, February 03, 2022
+I worked on UI screen's for LOGIN PAGE & VIEWBILLS PAGE with code yet to deploy.
 ## Monday, January 31, 2022
 I worked on Node.js which was in class assignment to deploy in Heroku by GitHub which is new stack for me.
 ## Thursday, January 27, 2022
