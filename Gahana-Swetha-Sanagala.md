@@ -1,4 +1,6 @@
 # Gahana Swetha Sanagala
+## Monday, January 31, 2022
+I worked on Node.js which was in class assignment to deploy in Heroku by GitHub which is new stack for me.
 ## Thursday, January 27, 2022
 I worked in RFP, statement of purpose which tell the purpose of our project and project vision that can help to elaborate the exact project.
 ## Sunday, January 23, 2022
