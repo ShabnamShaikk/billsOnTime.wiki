@@ -6,7 +6,7 @@ I worked on Node.js which was in class assignment to deploy in Heroku by GitHub 
 ## Thursday, January 27, 2022
 I worked in RFP, statement of purpose which tell the purpose of our project and project vision that can help to elaborate the exact project.
 ## Sunday, January 23, 2022
-I worked on RFP where I created the UI sketches for Login page, Sign Up page, View Bill page and Add Bill page, according to the clients requirements. I also updated project description and working. In coming weeks, I am going to work on remining RFP document.
+I worked on RFP where I created the UI sketches for Login page, Sign Up page, View Bills page and Add Bills page, according to the clients requirements. I also updated project description and working. In coming weeks, I am going to work on remining RFP document.
 
 ## Thursday, January 20, 2022
 I worked on my personal wiki page and started to update my work log.
