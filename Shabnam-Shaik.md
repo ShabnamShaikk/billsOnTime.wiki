@@ -1,6 +1,13 @@
 # Shabnam Shaik
 ## My Work Log
-
+###Monday, February 7th 2022
+Completed and committed the files with login, signup and home pages. Resolved pending issues with layouts. 
+###Saturday, February 5th 2022
+Adding html and css styles to login, signup and home page. 
+Reference links: [Link 1](https://code.visualstudio.com/Download)
+[Link 2](https://www.w3schools.com/css/default.asp)
+###Thursday,  February 3rd 2022
+Working on data files with login and signup. Also worked on documentation site for my project.
 ### Tuesday, February 1st 2022
 I worked designing & uploading UI screen's for HOME PAGE & SIGNUP PAGE including with code which I am yet to deploy.  
 ### Thursday, January 27th 2022
