@@ -1,4 +1,9 @@
 # Gahana Swetha Sanagala
+## Saturday, February 5th 2022
+Added HTML and CSS to index page 
+https://www.w3schools.com/html/html_images_background.asp
+
+https://www.w3schools.com/css/css_website_layout.asp
 ## Thursday, February 03, 2022
 I worked on UI screen's for LOGIN PAGE & VIEWBILLS PAGE with code yet to deploy.
 ## Monday, January 31, 2022
