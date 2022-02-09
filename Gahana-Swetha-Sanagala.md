@@ -1,8 +1,9 @@
 # Gahana Swetha Sanagala
 
 ## Saturday, February 5th 2022
-Reference link
 Added HTML and CSS to login, signup and home page.
+
+Reference link
 
 https://www.w3schools.com/html/html_images_background.asp
 
