@@ -21,7 +21,7 @@ Also along with my team mate worked on Contributor Guide.
 [Contributor Guide](https://swetha34.github.io/bills-on-time-doc/)
 
 ### Saturday, February 5th 2022
-Adding html and css styles to login, signup and home page. 
+Added html and css styles to login, signup and home page. 
 
 Reference links:
 
