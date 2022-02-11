@@ -1,7 +1,25 @@
 # Shabnam Shaik
 ## My Work Log
+### Thursday, February 10th 2022
+
+Deployed app in heroku. There are changes yet to be made in the app which will be working in future.
+
+[Heroku Link](https://billsontimeapp.herokuapp.com/)
+
+### Wednesday, February 9th 2022
+
+I worked on test coverage and along with my teammate helped with swagger.
+
+[SwaggerAPI](https://github.com/ShabnamShaikk/swagger-billsontime)
+
+[Test coverage](https://sonarcloud.io/project/overview?id=ShabnamShaikk_BillsOnTime)
+
 ### Monday, February 7th 2022
 Completed and committed the files with login, signup and home pages. Resolved pending issues with layouts. 
+Also along with my team mate worked on Contributor Guide.
+ 
+[Contributor Guide](https://swetha34.github.io/bills-on-time-doc/)
+
 ### Saturday, February 5th 2022
 Adding html and css styles to login, signup and home page. 
 
@@ -20,6 +38,7 @@ I worked on RFP and finished completing the document with all the necessary info
 [Link](https://github.com/ShabnamShaikk/BillsOnTime/blob/main/rfp.md)
 ### Tuesday, January 25th 2022
 Created an Auth0 account and installed Node.js 
+
 ### Sunday, January 23rd 2022
 I  worked along with my teammate and decided on clients. According to the client requirements, I designed UI sketches page for homepage & homepage after logging in. Also designed ER diagram. I also worked along with my teammate on creating RFP document in which UI sketches, Er diagram, Project Description and Working is been updated. More information about the project will be updated in RPF in coming week.
 
