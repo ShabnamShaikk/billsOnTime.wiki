@@ -1,4 +1,13 @@
 # Gahana Swetha Sanagala
+## Friday, February 10th 2022
+I worked on modules, project and deployed in Heroku.
+## Wednesday, February 9th 2022
+I worked on Swagger API documentation with GitHub pages.
+
+Link
+
+https://github.com/ShabnamShaikk/swagger-billsontime
+
 ## Monday, February 8th 2022
 Data modules and Add Bills, Pay Bills and All Bills Pages are done
 ## Saturday, February 5th 2022
