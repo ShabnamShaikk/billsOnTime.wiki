@@ -2,7 +2,7 @@
 ## Friday, February 10th 2022
 I worked on modules, project and deployed in Heroku.
 ## Wednesday, February 9th 2022
-I worked on Swagger API documentation with GitHub pages.
+I worked on Swagger API documentation with GitHub pages and worked on Test coverage.
 
 Link
 
