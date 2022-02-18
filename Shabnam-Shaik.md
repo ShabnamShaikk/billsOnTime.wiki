@@ -1,5 +1,12 @@
 # Shabnam Shaik
 ## My Work Log
+
+### Thursday, February 17th 2022
+I worked on creating actions, google analytics and pipelines for application along with my teammate.
+
+### Monday, February 14th 2022
+I worked on creating a DocFX file for my project along with my team mate.
+[DocFx Link](https://github.com/ShabnamShaikk/billsontime-doc)
 ### Thursday, February 10th 2022
 
 Deployed app in heroku. There are changes yet to be made in the app which will be working in future.
