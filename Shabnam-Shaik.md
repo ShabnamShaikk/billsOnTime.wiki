@@ -1,6 +1,15 @@
 # Shabnam Shaik
 ## My Work Log
 
+### Friday, 25th February 2022
+Worked on milestone Initial unit tests. 
+
+### Wednesday, 23rd February 2022
+Developed quality tests for my application on sonar cloud.  [Link](https://sonarcloud.io/project/overview?id=ShabnamShaikk_billsOnTime)
+
+### Sunday, February 20th 2022
+I looked for resources for auth0 for my application, still working on it.
+
 ### Thursday, February 17th 2022
 I worked on creating actions, google analytics and pipelines for application along with my teammate.
 
