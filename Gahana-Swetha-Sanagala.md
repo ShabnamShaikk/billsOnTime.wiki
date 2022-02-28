@@ -6,7 +6,7 @@ I worked on deployed quality test in sonar cloud for my project with my teammate
 
 [Link](https://sonarcloud.io/project/overview?id=ShabnamShaikk_billsOnTime)
 ## Monday, February 21st 2022
-I collected resources for creating Auth0 for my project as my stack is #C. I and my teammate are still in working on it.
+I collected resources for creating Auth0 for my project as my stack is #C. I and my teammate are still working on it.
 ## Thursday, February 17th 2022
 I worked on Actions, google analytics and pipelines in Heroku for my project along with my teammate.
 ## Monday, February 14th 2022
