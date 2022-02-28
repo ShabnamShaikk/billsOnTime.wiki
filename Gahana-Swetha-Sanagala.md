@@ -2,7 +2,7 @@
 ## Sunday, February 27th 2022
 I updated index.css file and images added for front page and updated ReadMe with providing some useful link.
 ## Wednesday, February 23rd 2022
-I worked on deployed quality test in sonar cloud for my project.
+I worked on deployed quality test in sonar cloud for my project with my teammate.
 
 [Link](https://sonarcloud.io/project/overview?id=ShabnamShaikk_billsOnTime)
 ## Monday, February 21st 2022
