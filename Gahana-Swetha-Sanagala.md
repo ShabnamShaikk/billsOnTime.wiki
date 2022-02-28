@@ -1,4 +1,20 @@
 # Gahana Swetha Sanagala
+## Sunday, February 27th 2022
+I updated index.css file and images added for front page and updated ReadMe with providing some useful link.
+## Wednesday, February 23rd 2022
+I worked on deployed quality test in sonar cloud for my project.
+
+[Link](https://sonarcloud.io/project/overview?id=ShabnamShaikk_billsOnTime)
+## Monday, February 21st 2022
+I collected resources for creating Auth0 for my project as my stack is #C. I and my teammate are still in working on it.
+## Thursday, February 17th 2022
+I worked on Actions, google analytics and pipelines in Heroku for my project along with my teammate.
+## Monday, February 14th 2022
+I worked on DocFx file for my project along with my teammate.
+
+[DocFx Link](https://github.com/ShabnamShaikk/billsontime-doc)
+
+
 ## Friday, February 10th 2022
 I worked on modules, project and deployed in Heroku.
 ## Wednesday, February 9th 2022
