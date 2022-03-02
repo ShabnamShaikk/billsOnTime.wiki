@@ -1,4 +1,7 @@
 # Gahana Swetha Sanagala
+## Tuesday, March 1st, 2022
+Added footer to the launch page.
+
 ## Sunday, February 27th, 2022
 I updated index.css file and image added for front page and updated ReadMe with providing some useful links. 
 ## Wednesday, February 23rd, 2022
