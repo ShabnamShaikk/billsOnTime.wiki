@@ -1,6 +1,9 @@
 # Shabnam Shaik
 ## My Work Log
 
+### Tuesdat, 1st March 2022
+Working on adding image on launch page.
+
 ### Friday, 25th February 2022
 Worked on milestone Initial unit tests. 
 
