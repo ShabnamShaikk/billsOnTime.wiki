@@ -31,7 +31,7 @@ I worked on test coverage and along with my teammate helped with swagger.
 
 [SwaggerAPI](https://github.com/ShabnamShaikk/swagger-billsontime)
 
-[Test coverage](https://sonarcloud.io/project/overview?id=ShabnamShaikk_BillsOnTime)
+[Test coverage](https://sonarcloud.io/summary/new_code?id=ShabnamShaikk_billsOnTime)
 
 ### Monday, February 7th 2022
 Completed and committed the files with login, signup and home pages. Resolved pending issues with layouts. 
