@@ -17,7 +17,9 @@ Deployment - Hereko
 
 # Requirements
 [Visual Studio Code 2022](https://visualstudio.microsoft.com/vs/)
+
 [Mango DB](https://docs.mongodb.com/manual/installation/)
+
 [Heroku](https://dashboard.heroku.com/apps)
 
 # Performance Metrics
@@ -28,4 +30,5 @@ Deployment - Hereko
 
 # UI Sketches
 In below link of RFP, you'll find UI sketches.
+
 [Link](https://raw.githubusercontent.com/ShabnamShaikk/billsOnTime/main/rfp.md)
