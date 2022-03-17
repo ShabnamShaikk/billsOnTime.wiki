@@ -14,7 +14,7 @@ Deployment - Hereko<br>
 [Mango DB](https://docs.mongodb.com/manual/installation/)<br>
 [Heroku](https://dashboard.heroku.com/apps)<br>
 
-# Performance Metrics
+# Performance Metrics/ Acceptance Criteria
 1. User satisfaction - The application is helpful for the user's for remembering and reminding about their bills.
 2. Error Rates - Until & Unless, the data entered doesn't match or if the given information about the Bill is incorrect, the error rate is nearly zero.
 3. Average Response Time - The home screen takes around 5 seconds to appear. Navigation of pages is roughly 3-4 seconds.
