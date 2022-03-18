@@ -1,7 +1,12 @@
 # Shabnam Shaik
 ## My Work Log
 
+### Thursday, 17th March 2022
+
+Added github login. This works locally, yet to work on deployment.
+
 ### Sunday, 13th March 2022
+
 Half progress with github login.
 
 ### Tuesday, 1st March 2022
