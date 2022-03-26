@@ -1,6 +1,25 @@
 # Shabnam Shaik
 ## My Work Log
 
+### Friday, 25th 2022
+Worked on Swagger(solved a small issue). Still working on Auth0 and Nunit testing.
+
+### Thursday, 24th 2022
+Added all footer links & made image look responsive.
+
+### Monday, 21st March 2022
+
+Working on Auth0. Getting help from other teams. 
+
+[Giridhar](https://github.com/giridhar196/classReminder/wiki/Giridhar-Addagalla) is helping us with it.
+
+
+### Saturday, 19th March 2022
+
+Still working on Auth0, need to work on redirection callback path. Started with Nunit testing. 
+
+[Link](https://auth0.com/docs/quickstart/backend/webapi-owin/01-authorization#configure-the-sample-project)
+
 ### Thursday, 17th March 2022
 
 Added github login. This works locally, yet to work on deployment.
@@ -16,7 +35,9 @@ Working on adding image on launch page.
 Worked on milestone Initial unit tests. 
 
 ### Wednesday, 23rd February 2022
-Developed quality tests for my application on sonar cloud.  [Link](https://sonarcloud.io/project/overview?id=ShabnamShaikk_billsOnTime)
+Developed quality tests for my application on sonar cloud.
+
+[Link](https://sonarcloud.io/project/overview?id=ShabnamShaikk_billsOnTime)
 
 ### Sunday, February 20th 2022
 I looked for resources for auth0 for my application, still working on it.
@@ -26,6 +47,7 @@ I worked on creating actions, google analytics and pipelines for application alo
 
 ### Monday, February 14th 2022
 I worked on creating a DocFX file for my project along with my team mate.
+
 [DocFx Link](https://github.com/ShabnamShaikk/billsontime-doc)
 ### Thursday, February 10th 2022
 
