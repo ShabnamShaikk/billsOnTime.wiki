@@ -1,6 +1,12 @@
 # Shabnam Shaik
 ## My Work Log
 
+### Tuesday, 29th 2022
+Changed footer links with github repo links. Sorted with heroku callback url, yet there is more work to get done with. Successfully working on local host.
+
+### Sunday, 27th 2022
+Started testing with creating report using dot cover. Rectifying the call back error regarding Auth0.
+
 ### Friday, 25th 2022
 Worked on Swagger(solved a small issue). Still working on Auth0 and Nunit testing.
 
