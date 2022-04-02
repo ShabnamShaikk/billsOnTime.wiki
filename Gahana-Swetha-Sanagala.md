@@ -1,4 +1,26 @@
 # Gahana Swetha Sanagala
+## Friday, April 1st, 2022
+ I worked by checking all the requirements for the milestones.
+## Thursday, March 31st, 2022
+Added some images and changed some login cshtml pages. So finally I and my teammate are done with doing GitHub Auth0 in LocalHost.
+
+![Screenshot (33)](https://user-images.githubusercontent.com/77765985/161355884-3ad3cd29-5242-4202-a9fa-1e1655844568.png)
+
+![Screenshot (34)](https://user-images.githubusercontent.com/77765985/161355889-d89f903c-0344-44da-a880-e31323d13f43.png)
+
+
+## Sunday, March 27th, 2022
+I tried working on a callback error for GitHub Auth0, N-Unit.
+## Friday, March 25th, 2022
+I worked swagger with some errors and N-unit testing.
+## Wednesday, March 23rd, 2022
+I worked on adding images for the background and updated the code for GitHub Auth0.
+## Saturday, March 19th, 2022
+By taking the help of other team members I have worked on GitHub Auth0.
+## Friday, March 18th, 2022
+I worked on GitHub Auth0 in program cs and N unit testing with my teammate
+
+[Link](https://auth0.com/docs/quickstart/backend/webapi-owin/01-authorization#configure-the-sample-project)
 ## Thursday, March 17th, 2022
 I worked on GitHub Auth0 successfully with my teammate and updated the workflow.
 ## Monday, March 7th, 2022
