@@ -1,10 +1,10 @@
 # Shabnam Shaik
 ## My Work Log
 
-### Thursday, 31st 2022
+### Thursday, 31st March  2022
 Reviewed all the milestones, issues and wiki.
 
-### Wednesday, 30th 2022
+### Wednesday, 30th March 2022
 Added test cases. Seeked help from other teams and auth0 couldn't be implemented.
 Below are the proofs:
 ![Screenshot (239)](https://user-images.githubusercontent.com/77766701/161353428-393c22d3-d915-4178-9dae-d3a67d8fbb3c.png)
@@ -14,16 +14,16 @@ Below are the proofs:
 _**login/callback?error=redirect_uri_mismatch&error_description=The+redirect_uri+MUST+match+the+registered+callback+URL+for+this+application.&error_uri=https%3A%2F%2Fdocs.github.com%2Fapps%2Fmanaging-oauth-apps%2Ftroubleshooting-authorization-request-errors%2F%23redirect-uri-mismatch&state**_
 
 
-### Tuesday, 29th 2022
+### Tuesday, 29th March  2022
 Changed footer links with github repo links. Sorted with heroku callback url, yet there is more work to get done with. Successfully working on local host.
 
-### Sunday, 27th 2022
+### Sunday, 27th March  2022
 Started testing with creating report using dot cover. Rectifying the call back error regarding Auth0.
 
-### Friday, 25th 2022
+### Friday, 25th March 2022
 Worked on Swagger(solved a small issue). Still working on Auth0 and Nunit testing.
 
-### Thursday, 24th 2022
+### Thursday, 24th March 2022
 Added all footer links & made image look responsive.
 
 ### Monday, 21st March 2022
