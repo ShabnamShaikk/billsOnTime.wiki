@@ -18,6 +18,7 @@ https://github.com/ShabnamShaikk/billsOnTime/wiki/Quality-review-artifacts
 # Shabnam Review's:
 Wiki: 
 Doing good: Project description, Group description, Individual wiki's
+
 Need to work: Mention Roles, Requirements, Acceptance Checklists, Stack Notes, UI sketches, Communication/Regular Meetings.
 
 Issues:
@@ -37,6 +38,23 @@ User stories: Need to mention there user stories in wiki.
 Availability of acceptance criteria: Need to mention in wiki.
 
 Screen sketches: Need to mention in wiki.
+
+
+# Review after their Presentation:
+Wiki: Included all UI sketches, Updated all individual wiki's and Project descriptions and Group descriptions.
+
+Issues & Milestones:
+All issues and related milestones are closed.
+
+Commits: Vivid view of both team mates commit history.
+
+Screen Sketches: Available in wiki.
+
+Availability of acceptance criteria: Need to mention in wiki.
+ 
+Running app: 
+![image](https://user-images.githubusercontent.com/77766701/165411371-0687923d-b236-44db-a214-1116116b65ab.png)
+
 
 # Swetha Review's:
 Client Feedback: App is working and deployed but still they should work on remaining cases.
