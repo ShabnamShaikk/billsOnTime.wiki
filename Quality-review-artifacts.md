@@ -42,7 +42,7 @@ Screen sketches: Need to mention in wiki.
 
 
 # Swetha Review's:
-Client Feedback: App is working and deployed and passed with all the requirements.
+Client Feedback: There are still working on Heroku Deployment. Link (https://quotemakerfornt.herokuapp.com/)
 
 Supporting website: Documentation are generated and link is updated to ReadMe.
 Link (https://github.com/Maruthi158/QuoteMaker-documentation)
