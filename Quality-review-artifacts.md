@@ -63,7 +63,7 @@ Only with the wiki & backend there are updated.
 overall project requirements are impressive.
 
 8 Question:
-If the semester ended at the time of this review, percent of the overall completion they have earned would be on A.
+If the semester ended at the time of this review, percent of the overall completion they have earned would be on **A**.
 
 
 # Review after their Presentation:
