@@ -2,7 +2,7 @@
 
 
 1 Question: 
-We started the review by going into their repo, https://github.com/Maruthi158/QuoteMaker & into hereko deployed application, https://quotemakerfrontendprod.herokuapp.com/.
+We started the review by going into their repo, https://github.com/Maruthi158/QuoteMaker & hereko deployed application, https://quotemakerfrontendprod.herokuapp.com/.
 
 2 Question:
 The application is a responsive app.
@@ -42,27 +42,28 @@ Screen sketches: Need to mention in wiki.
 
 
 # Swetha Review's:
-Client Feedback: App is working and deployed but still they should work on remaining cases.
+Client Feedback: App is working and deployed and passed with all the requirements.
 
-Supporting website: Documentation are still not generated.
+Supporting website: Documentation are generated and link is updated to ReadMe.
+Link (https://github.com/Maruthi158/QuoteMaker-documentation)
 
-Static analysis: Codacy analysis and sonar cloud is clear.
+Static analysis: Codacy analysis and sonar cloud is clear and badges are added to ReadMe.
 
-Unit tests/coverage: Need to still work on it.
+Unit tests/coverage: Test coverages are done and mentioned Link (https://maruthi158.github.io/TestingSampleProject/)
 
-Behavioral tests: Need to work on behavioral  tests. 
+Behavioral tests: behavioral tests are implemented.
 
-API specification: Swagger is not yet done. 
+API specification: Swagger is implemented with different models Link (https://quotemakerbackend.herokuapp.com/api-docs/)
 
 GitHub Actions: GitHub actions are clear and All workflows are updated.
 
 7 Question:
 Commits, Issues are really being impressive.
-Only with the wiki & backend there are lagging behind.
-They are also lagging behind with documentation, unit test coverage & on Swagger.
+Only with the wiki & backend there are updated.
+overall project requirements are impressive.
 
 8 Question:
-If the semester ended at the time of this review, percent of the overall completion they have earned would be on B.
+If the semester ended at the time of this review, percent of the overall completion they have earned would be on A.
 
 
 # Review after their Presentation:
@@ -98,4 +99,6 @@ Running app:
 
 
 7,8 Questions:
-They did a great job with their application, documentation sites & security analysis. There is a small glitch with their deployment maybe. They can earn a A grade.
+They did a great job with their application, documentation sites & security analysis.
+
+All requirements are showing the team affects all the information are available in ReadMe and wikis.
