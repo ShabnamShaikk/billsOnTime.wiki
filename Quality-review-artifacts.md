@@ -74,7 +74,7 @@ We started the review by going into their repo, https://github.com/Maruthi158/Qu
 The application is a responsive app.
 It has footer links related to project and also the home page takes to other page.
 
-3 Question: March 16th, 2022 
+3 Question: April 27, 2022 
 We have done the review as per today in the below.
 
 4 Question: Our artifact link
@@ -95,10 +95,3 @@ Availability of acceptance criteria: Need to mention in wiki.
 Running app: 
 ![image](https://user-images.githubusercontent.com/77766701/165411371-0687923d-b236-44db-a214-1116116b65ab.png)
 
-# Swetha's Review
-
-
-7,8 Questions:
-They did a great job with their application, documentation sites & security analysis.
-
-All requirements are showing the team affects all the information are available in ReadMe and wikis.
