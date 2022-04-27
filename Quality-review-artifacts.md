@@ -40,21 +40,6 @@ Availability of acceptance criteria: Need to mention in wiki.
 Screen sketches: Need to mention in wiki.
 
 
-# Review after their Presentation:
-Wiki: Included all UI sketches, Updated all individual wiki's and Project descriptions and Group descriptions.
-
-Issues & Milestones:
-All issues and related milestones are closed.
-
-Commits: Vivid view of both team mates commit history.
-
-Screen Sketches: Available in wiki.
-
-Availability of acceptance criteria: Need to mention in wiki.
- 
-Running app: 
-![image](https://user-images.githubusercontent.com/77766701/165411371-0687923d-b236-44db-a214-1116116b65ab.png)
-
 
 # Swetha Review's:
 Client Feedback: App is working and deployed but still they should work on remaining cases.
@@ -78,3 +63,39 @@ They are also lagging behind with documentation, unit test coverage & on Swagger
 
 8 Question:
 If the semester ended at the time of this review, percent of the overall completion they have earned would be on B.
+
+
+# Review after their Presentation:
+1 Question: 
+We started the review by going into their repo, https://github.com/Maruthi158/QuoteMaker & into hereko deployed application, https://quotemakerfrontendprod.herokuapp.com/.
+
+2 Question:
+The application is a responsive app.
+It has footer links related to project and also the home page takes to other page.
+
+3 Question: March 16th, 2022 
+We have done the review as per today in the below.
+
+4 Question: Our artifact link
+https://github.com/ShabnamShaikk/billsOnTime/wiki/Quality-review-artifacts
+
+# Shabnam's Review
+Wiki: Included all UI sketches, Updated all individual wiki's and Project descriptions and Group descriptions.
+
+Issues & Milestones:
+All issues and related milestones are closed.
+
+Commits: Clear view of both team mates commit history.
+
+Screen Sketches: Available in wiki.
+
+Availability of acceptance criteria: Need to mention in wiki.
+ 
+Running app: 
+![image](https://user-images.githubusercontent.com/77766701/165411371-0687923d-b236-44db-a214-1116116b65ab.png)
+
+# Swetha's Review
+
+
+7,8 Questions:
+They did a great job with their application, documentation sites & security analysis. There is a small glitch with their deployment maybe. They can earn a A grade.
